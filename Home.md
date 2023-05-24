@@ -58,6 +58,8 @@ VRChatでアバターの接触イベントを検知して、リアル世界の�
 
 [#HaptiConVRC でツイートしてね](https://twitter.com/intent/tweet?text=%23HaptiConVRC)
 
+# FAQ
+
 ## 動作しないとき
 
 * HaptiConVRCの新しいバージョンがリリースされていたら、更新してください。
