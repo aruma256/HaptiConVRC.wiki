@@ -3,6 +3,8 @@
 VRChatでアバターの接触イベントを検知して、リアル世界のデバイス（Joy-Conなど）の振動として表現するソフトウェアです。
 視覚によるVR感覚では困難な、視野外の接触イベントの知覚を簡単に得ることができます。
 
+2022/10/08 公開
+
 # 必要なもの
 
 * PCVR環境
@@ -35,7 +37,8 @@ VRChatでアバターの接触イベントを検知して、リアル世界の�
 ![image](https://github.com/aruma256/HaptiConVRC/assets/22253623/8f606cbb-25d5-479b-969f-959d3acc8726)
 1. レシーバーの設定
     * Receiver Type : **`Proximity`**
-    * Parameter : **`HaptiConVRC/L`** (左コントローラー用) または **`HaptiConVRC/R`** (右コントローラー用)
+    * Parameter : **`HaptiConVRC/L`** (左コントローラー用) または **`HaptiConVRC/R`** (右コントローラー用)  
+![image](https://github.com/aruma256/HaptiConVRC/assets/22253623/34ca00c1-6a68-476c-818e-ef148e7ca293)
 1. コントローラーを2つ使う場合は、新たに `Create Empty` を作成し、同様にレシーバーの設定までを完了させる。
 1. アバターをアップロードする。
 
@@ -47,15 +50,19 @@ VRChatでアバターの接触イベントを検知して、リアル世界の�
 ## HaptiConVRCアプリのセットアップと実行
 
 1. Joy-ConをPCに接続する。
-    * Joy-ConをSwitch本体から取り外し、ペアリングボタンを長押しし、WindowsのBluetooth接続設定からペアリングをする
+    * Joy-ConをSwitch本体から取り外し、ペアリングボタンを長押しし、WindowsのBluetooth接続設定からペアリングをする。
     * Switch本体つなげると、Joy-ConとSwitch本体が再ペアリングされる。
     * PC側にペアリング情報が残っていると、再ペアリングできない。その場合はPCでペアリング解除を行う。
-1. `main.py` を実行する。
+1. `HaptiConVRC.exe` を起動する。
+1. コントローラー接続 ボタンをクリックする。
 
 [#HaptiConVRC でツイートしてね](https://twitter.com/intent/tweet?text=%23HaptiConVRC)
 
 ## 動作しないとき
 
-* Avatar Overlay を使い、Contactが設定できていること・反応することを確認してください。
+* HaptiConVRCの新しいバージョンがリリースされていたら、更新してください。
+* 円形メニュー → Options → Config → Avatar Overlay → Contacts を使い、鏡の前で自分でContactに触り、Contactが反応すること（色が変わること）を確認してください。
+* 円形メニュー → Expression Menu → Option → Reset を試してください。
+* 一度VRChatを終了し、`C:/Users/(ユーザー名)/AppData/LocalLow/VRChat/VRChat/OSC/(userID)/Avatars/` 内のjsonファイルを削除してから再起動してください。
+* コントローラーを再ペアリングしてください。
 * パラメータ名のタイプミスや大文字小文字に誤りがないか確認してください。
-* 一度VRChatを終了し、`C:/Users/(ユーザー名)/AppData/LocalLow/VRChat/VRChat/OSC/(userID)/Avatars/` 内のjsonファイルを削除してから再起動するとうまくいくことがあるようです。
