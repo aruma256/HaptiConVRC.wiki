@@ -1,6 +1,4 @@
-# Help
-
-## 動作しないとき
+# 動作しないとき
 
 * HaptiConVRCの新しいバージョンがリリースされていたら、更新してください。
 * 円形メニュー → Options → Config → Avatar Overlay → Contacts を使い、鏡の前で自分でContactに触り、Contactが反応すること（色が変わること）を確認してください。
