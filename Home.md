@@ -9,8 +9,8 @@ VRChatでアバターの接触イベントを検知して、リアル世界の�
 
 * PCVR環境
     * PCはBluetooth接続可能なこと（USBのBluetoothアダプタなど）
-* 対応デバイス
-    * 現時点では、 Joy-Con L または R
+* 対応デバイス (v0.4.0 時点)
+    * Joy-Con L / R
 
 # 導入方法
 
@@ -45,7 +45,7 @@ VRChatでアバターの接触イベントを検知して、リアル世界の�
 ## VRChat側の設定（初回のみ）
 
 1. 円形メニュー → Options → OSC → Enabled にする。
-1. 円形メニュー → Options → Config → Avatar Overlay → Contacts を使い、鏡の前で自分でContactに触り、Contactが反応すること（色が変わること）を確認する。
+1. 円形メニュー → Options → Config → Avatar Overlay → Contacts を有効化してから鏡の前でContactに触り、Contactが反応すること（色が変わること）を確認する。
 
 ## HaptiConVRCアプリのセットアップと実行
 
@@ -55,6 +55,7 @@ VRChatでアバターの接触イベントを検知して、リアル世界の�
     * PC側にペアリング情報が残っていると、再ペアリングできない。その場合はPCでペアリング解除を行う。
 1. `HaptiConVRC.exe` を起動する。
 1. コントローラー接続 ボタンをクリックする。
+1. テスト ボタンを押し、振動が発生することを確認する。必要あれば、振動強度を調整する。
 
 [#HaptiConVRC でツイートしてね](https://twitter.com/intent/tweet?text=%23HaptiConVRC)
 
